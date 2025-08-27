@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- AOS CSS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1><a href="index.html" class="home-link">M O X</a></h1>
+  <h2>Contact US</h2>
+    <nav>
+    <a href="index.html"data-aos="slide-up">Home</a>
+    <a href="about.html"data-aos="slide-up">About Us</a>
+    <a href="services.html"data-aos="slide-up">Our Services</a>
+    <a href="products.html"data-aos="slide-up">Our Products</a>
+    <a href="gallery.html"data-aos="slide-up">Gallery</a>
+    <a href="blog.html"data-aos="slide-up">Blog</a>
+    <a href="contact.html"data-aos="slide-up">Contact Us</a>
+  </nav>
+</header>
+
+  <main>
+  <div class="contact-horizontal">
+    
+    <!-- Formulir Kontak -->
+    <div class="contact-left">
+      <h2>Contact</h2>
+      <form class="contact-form" action="http://localhost:3000/contact" method="POST">
+  <label for="nama">Name:</label>
+  <input type="text" id="nama" name="name" required>
+
+  <label for="email">Email:</label>
+  <input type="email" name="email" name="_replyto" required>
+
+  <label for="pesan">Message:</label>
+  <textarea id="pesan" name="message" rows="5" required></textarea>
+  <!-- Tombol Submit -->
+  <button type="submit" class="ripple-button">Submit</button>
+    <!-- Redirect ke halaman setelah submit -->
+  <input type="hidden" name="_redirect" value="thankyou.html">
+</form>
+    </div>
+    <!-- Map -->
+    <div class="contact-right">
+      <h3>Our Location</h3>
+      <iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.0698109849322!2d103.96855907590181!3d1.1098555988795007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d98b850545be0f%3A0xda5b76e5ff3a94ec!2sTiban%20Mas%20Asri!5e0!3m2!1sen!2sus!4v1755944840697!5m2!1sen!2sus" 
+  width="100%" 
+  height="100%" 
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+    </div>
+
+  </div>
+</main>
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <!-- Kolom 1: Navigasi -->
+    <div class="footer-nav">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="products.html">Our Products</a></li>
+        <li><a href="gallery.html"data-aos="slide-up">Gallery</a></li>
+        <li><a href="blog.html"data-aos="slide-up">Blog</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Kolom 2: Logo / Nama -->
+    <div class="footer-brand">
+      <h3>M O X</h3>
+      <p>Best Maritime & IT Solutions for your company .</p>
+    </div>
+
+    
+
+    <!-- Kolom 3: Kontak -->
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: <a href="mailto:moxconnexion@gmail.com">moxconnexion@gmail.com</a></p>
+      <p>WhatsApp: <a href="https://wa.me/6285156728236" target="_blank">+62 851-5672-8236</a></p>
+      <p>Lokasi: TIBAN MAS ASRI BLOK A NO. 10, KEC. SEKUPANG, KOTA BATAM, INDONESIA</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 MOX. All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/6285156728236" class="wa-float" target="_blank">
+  💬 Call Us via Whatsapp
+</a>
+<button id="backToTop" title="Kembali ke atas">⬆</button>
+<script src="js/script.js"></script>
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+
+</body>
+</html>
